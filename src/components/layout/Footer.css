@@ -1,0 +1,20 @@
+footer {
+  border-top: 1px solid #e6ece5;
+  padding: 28px max(32px, calc((100vw - 1286px) / 2));
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  color: #a2b0a4;
+  font-size: 12px;
+}
+footer .brand {
+  font-size: 17px;
+}
+footer .brand-mark {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+}
+footer > span:last-child {
+  margin-left: auto;
+}

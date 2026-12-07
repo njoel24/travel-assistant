@@ -1,0 +1,100 @@
+header {
+  height: 76px;
+  background: #fff;
+  border-bottom: 1px solid #e9eeea;
+}
+.header-inner {
+  max-width: 1350px;
+  margin: auto;
+  height: 100%;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  gap: 78px;
+}
+.brand {
+  text-decoration: none;
+  color: #143d30;
+  font-family: Manrope, sans-serif;
+  font-weight: 800;
+  font-size: 23px;
+  letter-spacing: -1.2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.brand-mark {
+  background: #1e5743;
+  color: #fff;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+}
+.brand-dot {
+  color: #e99a68;
+  margin-left: -8px;
+}
+nav {
+  height: 100%;
+  display: flex;
+  gap: 36px;
+}
+nav a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #78867e;
+  font-size: 14px;
+  font-weight: 600;
+  position: relative;
+}
+nav a.active {
+  color: #1b4636;
+}
+nav a.active:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #b4d4bf;
+}
+.header-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+.demo-pill {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #728078;
+  background: #f1f4f0;
+  border-radius: 20px;
+  padding: 8px 11px;
+}
+.demo-pill span {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: #d9a76a;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+.help,
+.mobile-menu {
+  background: none;
+  border: 0;
+  color: #526b5e;
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  font-size: 14px;
+}
+.mobile-menu {
+  display: none;
+}

@@ -1,0 +1,216 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #18372e;
+  background: #f8f9f6;
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+main {
+  max-width: 1350px;
+  margin: auto;
+  padding: 0 32px;
+}
+@media (max-width: 850px) {
+  .header-inner {
+    gap: 30px;
+  }
+  .hero-note,
+  .transport-hint {
+    display: none;
+  }
+  .results-layout {
+    grid-template-columns: 1fr;
+  }
+  aside {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+  .control {
+    padding: 0 10px;
+  }
+  .search-button {
+    padding: 0 15px;
+  }
+  .stops {
+    flex-wrap: wrap;
+  }
+  .stop-field {
+    flex: 1 1 28%;
+  }
+  .add-stop {
+    height: 50px;
+  }
+  .transport {
+    flex-wrap: wrap;
+    padding: 15px 0;
+  }
+  .planner-bottom {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .control {
+    flex: 1 1 25%;
+  }
+  .how {
+    display: block;
+  }
+  .how p {
+    margin-top: 20px;
+  }
+}
+@media (max-width: 600px) {
+  header {
+    height: 65px;
+  }
+  .header-inner,
+  main {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .header-inner {
+    gap: 0;
+  }
+  .header-right {
+    gap: 10px;
+  }
+  .help {
+    display: none;
+  }
+  .mobile-menu {
+    display: block;
+  }
+  nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    right: 0;
+    background: white;
+    height: auto;
+    padding: 20px;
+    z-index: 2;
+    box-shadow: 0 8px 15px #0001;
+  }
+  nav.open {
+    display: flex;
+  }
+  nav a.active:after {
+    display: none;
+  }
+  .hero {
+    padding-top: 40px;
+  }
+  .hero h1 {
+    font-size: 37px;
+  }
+  .hero p {
+    line-height: 1.6;
+  }
+  .planner {
+    padding: 19px 16px 0;
+  }
+  .planner-sub,
+  .multi-label {
+    display: none;
+  }
+  .stops {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .stop-field {
+    height: 61px;
+  }
+  .stop-arrow {
+    display: none;
+  }
+  .add-stop {
+    height: 42px;
+  }
+  .planner-bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .control {
+    padding: 0;
+    border: 0;
+  }
+  .travelers {
+    padding-top: 10px;
+  }
+  .search-button {
+    grid-column: 1/-1;
+  }
+  .transport > span:first-child {
+    width: 100%;
+  }
+  .results-section {
+    padding: 50px 0;
+  }
+  .results-heading {
+    align-items: start;
+    gap: 15px;
+    flex-direction: column;
+  }
+  .results-heading h2 {
+    font-size: 26px;
+  }
+  .result-meta span {
+    display: none;
+  }
+  .result-card {
+    padding: 16px;
+  }
+  .journey {
+    gap: 12px;
+  }
+  .price {
+    padding-left: 12px;
+    min-width: 110px;
+  }
+  .price div {
+    font-size: 20px;
+  }
+  .price div span {
+    display: block;
+  }
+  .city-labels {
+    font-size: 11px;
+  }
+  .route-details {
+    font-size: 10px;
+  }
+  .comfort {
+    font-size: 10px;
+  }
+  .sample {
+    font-size: 8px;
+  }
+  aside {
+    grid-template-columns: 1fr;
+  }
+  .how {
+    padding-bottom: 35px;
+  }
+  footer {
+    padding: 25px 18px;
+    flex-wrap: wrap;
+  }
+  footer > span:last-child {
+    display: none;
+  }
+}
